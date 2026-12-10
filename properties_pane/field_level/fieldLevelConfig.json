@@ -330,6 +330,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -351,11 +352,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -478,6 +481,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -487,11 +491,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -943,6 +949,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -964,11 +971,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1091,6 +1100,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -1100,11 +1110,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1543,6 +1555,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -1564,11 +1577,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -1691,6 +1706,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -1700,11 +1716,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2143,6 +2161,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -2164,11 +2183,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2291,6 +2312,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -2300,11 +2322,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2743,6 +2767,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -2764,11 +2789,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -2891,6 +2918,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -2900,11 +2928,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3336,6 +3366,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -3357,11 +3388,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3484,6 +3517,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -3493,11 +3527,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -3857,6 +3893,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -3878,11 +3915,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -4005,6 +4044,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -4014,11 +4054,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -4363,6 +4405,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -4384,11 +4427,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -4511,6 +4556,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -4520,11 +4566,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -4882,6 +4930,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -4903,11 +4952,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -5030,6 +5081,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -5039,11 +5091,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -5409,6 +5463,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -5430,11 +5485,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -5557,6 +5614,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -5566,11 +5624,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -5936,6 +5996,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -5957,11 +6018,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -6084,6 +6147,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -6093,11 +6157,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -6463,6 +6529,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -6484,11 +6551,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -6611,6 +6680,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -6620,11 +6690,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -7072,6 +7144,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -7093,11 +7166,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -7199,6 +7274,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -7208,11 +7284,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -7571,6 +7649,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "primaryKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Primary key options",
 				"dependency": {
 					"type": "and",
@@ -7592,11 +7671,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
@@ -7699,6 +7780,7 @@ making sure that you maintain a proper JSON format.
 				"propertyType": "group",
 				"groupItemLimit": 1,
 				"propertyKeyword": "uniqueKeyOptions",
+				"enableForReference": true,
 				"propertyTooltip": "Unique key options",
 				"dependency": {
 					"key": "unique",
@@ -7708,11 +7790,13 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Comment",
 						"propertyKeyword": "indexComment",
+						"enableForReference": true,
 						"propertyTooltip": "comment",
 						"addTimestampButton": false,
 						"propertyType": "details",
