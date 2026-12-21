@@ -318,15 +318,25 @@ const getModifyCompositeKeyScriptDtos = (collection, config, scriptFormat) => {
 };
 
 /**
+ * Studio drops compMod from attributes that reference a model definition, so their current name is used instead
+ * @param {string} name
+ * @param {AlterCollectionColumnDto} columnJsonSchema
+ * @param {AlterCollectionDto} collection
+ * @return {AlterCollectionColumnDto | undefined}
+ * */
+const getOldColumnJsonSchema = (name, columnJsonSchema, collection) =>
+	collection.role.properties[columnJsonSchema.compMod?.oldField?.name ?? name];
+
+/**
  * Check if field was changed to be a regular key
+ * @param {string} name
  * @param {AlterCollectionColumnDto} columnJsonSchema
  * @param {AlterCollectionDto} collection
  * @param {KeyConstraintConfig} config
  * @return {boolean}
  * */
-const wasFieldChangedToBeARegularKey = (columnJsonSchema, collection, config) => {
-	const oldName = columnJsonSchema.compMod.oldField.name;
-	const oldColumnJsonSchema = collection.role.properties[oldName];
+const wasFieldChangedToBeARegularKey = (name, columnJsonSchema, collection, config) => {
+	const oldColumnJsonSchema = getOldColumnJsonSchema(name, columnJsonSchema, collection);
 
 	const isRegularKey = columnJsonSchema[config.columnKeyProperty] && !columnJsonSchema[config.compositeKeyProperty];
 	const wasTheFieldAnyKey = Boolean(oldColumnJsonSchema?.[config.columnKeyProperty]);
@@ -336,14 +346,14 @@ const wasFieldChangedToBeARegularKey = (columnJsonSchema, collection, config) =>
 
 /**
  * Check if field is no longer a regular key
+ * @param {string} name
  * @param {AlterCollectionColumnDto} columnJsonSchema
  * @param {AlterCollectionDto} collection
  * @param {KeyConstraintConfig} config
  * @return {boolean}
  * */
-const isFieldNoLongerARegularKey = (columnJsonSchema, collection, config) => {
-	const oldName = columnJsonSchema.compMod.oldField.name;
-	const oldJsonSchema = collection.role.properties[oldName];
+const isFieldNoLongerARegularKey = (name, columnJsonSchema, collection, config) => {
+	const oldJsonSchema = getOldColumnJsonSchema(name, columnJsonSchema, collection);
 	const wasTheFieldARegularKey =
 		oldJsonSchema?.[config.columnKeyProperty] && !oldJsonSchema?.[config.compositeKeyProperty];
 
@@ -353,14 +363,14 @@ const isFieldNoLongerARegularKey = (columnJsonSchema, collection, config) => {
 
 /**
  * Check if regular key was modified (constraint name changed)
+ * @param {string} name
  * @param {AlterCollectionColumnDto} columnJsonSchema
  * @param {AlterCollectionDto} collection
  * @param {KeyConstraintConfig} config
  * @return {boolean}
  * */
-const wasRegularKeyModified = (columnJsonSchema, collection, config) => {
-	const oldName = columnJsonSchema.compMod.oldField.name;
-	const oldJsonSchema = collection.role.properties[oldName] || {};
+const wasRegularKeyModified = (name, columnJsonSchema, collection, config) => {
+	const oldJsonSchema = getOldColumnJsonSchema(name, columnJsonSchema, collection) || {};
 
 	const isRegularKey = columnJsonSchema[config.columnKeyProperty] && !columnJsonSchema[config.compositeKeyProperty];
 	const wasTheFieldARegularKey =
@@ -378,14 +388,14 @@ const wasRegularKeyModified = (columnJsonSchema, collection, config) => {
 
 /**
  * Check if regular key changed in transition from composite to regular
+ * @param {string} name
  * @param {AlterCollectionColumnDto} columnJsonSchema
  * @param {AlterCollectionDto} collection
  * @param {KeyConstraintConfig} config
  * @return {PrimaryKeyTransitionDto}
  * */
-const wasRegularKeyChangedInTransitionFromCompositeToRegular = (columnJsonSchema, collection, config) => {
-	const oldName = columnJsonSchema.compMod.oldField.name;
-	const oldColumnJsonSchema = collection.role.properties[oldName];
+const wasRegularKeyChangedInTransitionFromCompositeToRegular = (name, columnJsonSchema, collection, config) => {
+	const oldColumnJsonSchema = getOldColumnJsonSchema(name, columnJsonSchema, collection);
 
 	const isRegularKey = columnJsonSchema[config.columnKeyProperty] && !columnJsonSchema[config.compositeKeyProperty];
 	const wasTheFieldAnyKey = Boolean(oldColumnJsonSchema?.[config.columnKeyProperty]);
@@ -430,17 +440,17 @@ const wasRegularKeyChangedInTransitionFromCompositeToRegular = (columnJsonSchema
 
 /**
  * Check if regular key changed in transition from regular to composite
+ * @param {string} name
  * @param {AlterCollectionColumnDto} columnJsonSchema
  * @param {AlterCollectionDto} collection
  * @param {KeyConstraintConfig} config
  * @return {PrimaryKeyTransitionDto}
  * */
-const wasRegularKeyChangedInTransitionFromRegularToComposite = (columnJsonSchema, collection, config) => {
-	const oldName = columnJsonSchema.compMod.oldField.name;
-	const oldColumnJsonSchema = collection.role.properties[oldName];
+const wasRegularKeyChangedInTransitionFromRegularToComposite = (name, columnJsonSchema, collection, config) => {
+	const oldColumnJsonSchema = getOldColumnJsonSchema(name, columnJsonSchema, collection);
 
 	const wasRegularKey =
-		oldColumnJsonSchema[config.columnKeyProperty] && !oldColumnJsonSchema[config.compositeKeyProperty];
+		oldColumnJsonSchema?.[config.columnKeyProperty] && !oldColumnJsonSchema?.[config.compositeKeyProperty];
 	const isTheFieldAnyKey = Boolean(columnJsonSchema?.[config.columnKeyProperty]);
 
 	if (!(wasRegularKey && isTheFieldAnyKey)) {
@@ -496,10 +506,11 @@ const getAddRegularKeyScriptDtos = (collection, config, scriptFormat) => {
 
 	return _.toPairs(collection.properties)
 		.filter(([name, jsonSchema]) => {
-			if (wasFieldChangedToBeARegularKey(jsonSchema, collection, config)) {
+			if (wasFieldChangedToBeARegularKey(name, jsonSchema, collection, config)) {
 				return true;
 			}
 			const transitionToRegularDto = wasRegularKeyChangedInTransitionFromCompositeToRegular(
+				name,
 				jsonSchema,
 				collection,
 				config,
@@ -507,7 +518,7 @@ const getAddRegularKeyScriptDtos = (collection, config, scriptFormat) => {
 			if (transitionToRegularDto.didTransitionHappen) {
 				return transitionToRegularDto.wasPkChangedInTransition;
 			}
-			return wasRegularKeyModified(jsonSchema, collection, config);
+			return wasRegularKeyModified(name, jsonSchema, collection, config);
 		})
 		.map(([name, jsonSchema]) => {
 			const columns = [{ name, isActivated: jsonSchema.isActivated }];
@@ -549,10 +560,11 @@ const getDropRegularKeyScriptDtos = (collection, config) => {
 
 	return _.toPairs(collection.properties)
 		.filter(([name, jsonSchema]) => {
-			if (isFieldNoLongerARegularKey(jsonSchema, collection, config)) {
+			if (isFieldNoLongerARegularKey(name, jsonSchema, collection, config)) {
 				return true;
 			}
 			const transitionToRegularDto = wasRegularKeyChangedInTransitionFromRegularToComposite(
+				name,
 				jsonSchema,
 				collection,
 				config,
@@ -560,11 +572,10 @@ const getDropRegularKeyScriptDtos = (collection, config) => {
 			if (transitionToRegularDto.didTransitionHappen) {
 				return transitionToRegularDto.wasPkChangedInTransition;
 			}
-			return wasRegularKeyModified(jsonSchema, collection, config);
+			return wasRegularKeyModified(name, jsonSchema, collection, config);
 		})
 		.map(([name, jsonSchema]) => {
-			const oldName = jsonSchema.compMod.oldField.name;
-			const oldJsonSchema = collection.role.properties[oldName];
+			const oldJsonSchema = getOldColumnJsonSchema(name, jsonSchema, collection);
 			const oldKey = getRegularKeyData(oldJsonSchema, config);
 
 			const { statement } = generateConstraint({
